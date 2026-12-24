@@ -290,6 +290,9 @@
     html{scroll-behavior:auto;}
   }
   footer .f-meta.disclaimer{color:var(--ink-2);font-family:var(--sans);font-size:.88rem;margin-top:12px;}
+  /* keep the whole menu visible */
+  .nav-links a{display:block;}
+  @media(max-width:480px){.nav-name + .nav-links{margin-left:-9px;}.nav-inner{flex-wrap:wrap;gap:4px 16px;padding-top:10px;padding-bottom:10px;}}
 </style>
 </head>
 <body>
@@ -317,6 +320,12 @@
   <section class="block" id="publications">
     <div class="wrap">
       <div class="body" style="max-width:760px;">
+        <div class="pub">
+          <h3 class="pub-title">From Potential Energy to Free Energy Barriers: Why Two Chemists Compute Different Reaction Barriers<span class="badge">Accepted</span></h3>
+          <p class="pub-authors"><b>S. Saurav</b>, S. Paladhi</p>
+          <span class="pub-venue">Resonance &ndash; Journal of Science Education &middot; 2026</span>
+        </div>
+
         <div class="pub has-thumb">
           <a class="pub-thumb contain" href="https://doi.org/10.1039/D5CP03448E" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="images/pubs/pccp-2026-toc.png" alt="Table of contents graphic, PCCP 2026" loading="lazy" onerror="this.closest('.pub').classList.remove('has-thumb');this.parentNode.remove()"></a>
           <div>
@@ -358,12 +367,6 @@
           </h3>
           <p class="pub-authors">A. Mondal, H. Seenivasan, <b>S. Saurav</b>, A. K. Tiwari</p>
           <span class="pub-venue">Indian J. Chem. A &middot; 2013</span>
-        </div>
-
-        <div class="pub">
-          <h3 class="pub-title">From Potential Energy to Free Energy Barriers: Why Two Chemists Compute Different Reaction Barriers<span class="badge">Accepted</span></h3>
-          <p class="pub-authors"><b>S. Saurav</b>, S. Paladhi</p>
-          <span class="pub-venue">Resonance &ndash; Journal of Science Education &middot; 2026</span>
         </div>
 
       </div>
